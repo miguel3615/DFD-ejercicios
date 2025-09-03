@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+66
+'hola este es un programa para calcular un promedio de tres notas'
+4
+1
+35
+'por favor ingrese la primera nota'
+5
+1
+1
+a
+4
+1
+35
+'por favor ingrese la segunda nota'
+5
+1
+1
+b
+4
+1
+35
+'por favor ingresa la tercera nota'
+5
+1
+1
+d
+6
+1
+1
+c
+9
+(a+b+d)/3
+4
+1
+31
+'tu promedio de notas es  ' , c
+1

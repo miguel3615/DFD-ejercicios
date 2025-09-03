@@ -1,0 +1,49 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+126
+'hola este es un programa que permite calcular soluciones de la ecuacion cuadratica sabes que la formula es ax² + bx + c = 0 '
+4
+1
+35
+"Ingrese el Coeficiente Cuadratico"
+5
+1
+1
+a
+4
+1
+21
+"Ingrese el numero B"
+5
+1
+1
+b
+4
+1
+21
+"Ingrese el numero C"
+5
+1
+1
+c
+6
+2
+4
+res1
+31
+(-b+(b^ 2-(4*a*c))^(1/2))/(2*a)
+4
+res2
+31
+(-b-(b^ 2-(4*a*c))^(1/2))/(2*a)
+4
+1
+98
+"su  resultado con ecuacion positiva es ", res1, " su resultado co n ecuacion negativa es  ", res2
+1

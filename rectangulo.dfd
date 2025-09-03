@@ -1,0 +1,37 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+65
+'hola este es un programa para calcular el area de un rectangulo'
+4
+1
+27
+'por favor ingrese la base'
+5
+1
+1
+b
+4
+1
+35
+'ahora por favor ingrese la altura'
+5
+1
+1
+a
+6
+1
+1
+c
+3
+a*b
+4
+1
+32
+'el area del rectangulo es ' , c
+1
